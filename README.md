@@ -47,3 +47,7 @@ The app needs no special permissions and sends no data anywhere.
 ## Icons
 
 The icons in `App/Assets.xcassets` are from a commercially licensed set (UI8). They are included only so the app can be built, and may not be reused in other projects.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The license does not cover the icons described above.
