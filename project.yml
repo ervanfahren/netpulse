@@ -1,0 +1,25 @@
+name: Netpulse
+options:
+  deploymentTarget:
+    macOS: "15.0"
+packages:
+  NetpulseCore:
+    path: Core
+targets:
+  Netpulse:
+    type: application
+    platform: macOS
+    sources: [App]
+    dependencies:
+      - package: NetpulseCore
+    info:
+      path: App/Info.plist
+      properties:
+        LSUIElement: true
+        LSApplicationCategoryType: public.app-category.utilities
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ervanfahren.netpulse
+        SWIFT_VERSION: "6.0"
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: YES
